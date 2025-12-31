@@ -3,7 +3,6 @@ using System;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.DependencyInjection;
 using RabbitMQ.Client;
-using System.Globalization;
 
 namespace c{
 public class main{
@@ -23,14 +22,13 @@ public class client{
             UserName = "guest",
             Password = "guest",
         };
-        string t = DateTime.UtcNow.ToString("o", CultureInfo.InvariantCulture);
         Console.Error.WriteLine(
             DateTimeOffset.UtcNow.ToUnixTimeSeconds().ToString()
-            +" BGN construct");
+            +" BGN connect");
         _ = m.CreateConnection();
         Console.Error.WriteLine(
             DateTimeOffset.UtcNow.ToUnixTimeSeconds().ToString()
-            +" END construct");
+            +" END connect");
     }
 }
 }
