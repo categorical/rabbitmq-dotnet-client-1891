@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+  </PropertyGroup>
+<PropertyGroup Condition="'$(configuration)'=='release'">
+    <debugtype>none</debugtype>
+    <optimize>true</optimize>
+</PropertyGroup>
+<ItemGroup>
+<!--
+<packagereference Include="rabbitmq.client" version="6.3.0"/>
+<packagereference Include="rabbitmq.client" version="7.2.0" />
+-->
+<packagereference Include="rabbitmq.client" version="6.8.1"/>
+</ItemGroup>
+</Project>
